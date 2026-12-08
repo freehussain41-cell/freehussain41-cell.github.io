@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohallah Sadeeq Shah, Alidhara – Lah Bawli</title>
+<meta name="description" content="Official website of Mohallah Sadeeq Shah, Alidhara, Ward No. 09, Lah, Tehsil Thannamandi – 185212.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#f3efe2;--mute:#cfd8cc;--gold:#e3b95a;--line:#e3b95a55;--box:#0b1a1499;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:#07120e;overflow-x:hidden;line-height:1.8}
+/* 3D scene */
+.scene{position:fixed;inset:0;z-index:-1;overflow:hidden;perspective:1200px;background:linear-gradient(180deg,#050d1c 0%,#0d2a3a 38%,#1f5a54 62%,#e0a84a 92%)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 30% 8%,#fff,transparent),radial-gradient(1.5px 1.5px at 55% 22%,#fff,transparent),radial-gradient(1px 1px at 72% 10%,#fff,transparent),radial-gradient(1.5px 1.5px at 88% 26%,#fff,transparent),radial-gradient(1px 1px at 44% 34%,#fff,transparent),radial-gradient(1px 1px at 8% 40%,#fff,transparent),radial-gradient(1px 1px at 94% 6%,#fff,transparent);opacity:.8;animation:tw 5s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.4}}
+.moon{position:absolute;right:12%;top:9%;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffbe8,#e8dcae 60%,#b9a96b);box-shadow:0 0 60px 20px #f5e8a755}
+.layer{position:absolute;left:-5%;width:110%;bottom:0;will-change:transform}
+.layer svg{display:block;width:100%;height:100%}
+.l1{height:62vh}.l2{height:50vh}.l3{height:38vh}.l4{height:26vh}
+.fog{position:absolute;left:0;right:0;bottom:0;height:45vh;background:linear-gradient(0deg,#0a1c14cc,transparent);pointer-events:none}
+.rings{position:absolute;inset:0;transform-style:preserve-3d}
+.ring{position:absolute;border-radius:50%;border:2px solid #e3b95a66;transform-style:preserve-3d;box-shadow:0 0 30px #e3b95a33,inset 0 0 30px #e3b95a22}
+.ra{width:360px;height:360px;left:-120px;top:22%;animation:r1 30s linear infinite}
+.rb{width:260px;height:260px;right:-60px;top:46%;animation:r2 24s linear infinite;border-color:#7be0b255}
+.rc{width:160px;height:160px;left:60%;top:14%;animation:r1 18s linear infinite reverse}
+@keyframes r1{from{transform:rotateX(70deg) rotateZ(0)}to{transform:rotateX(70deg) rotateZ(360deg)}}
+@keyframes r2{from{transform:rotateY(70deg) rotateZ(0)}to{transform:rotateY(70deg) rotateZ(360deg)}}
+.cube{position:absolute;width:60px;height:60px;transform-style:preserve-3d;animation:cb 20s linear infinite}
+.cube i{position:absolute;inset:0;border:1.5px solid #e3b95a88;background:#e3b95a14}
+.cube i:nth-child(1){transform:translateZ(30px)}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(30px)}.cube i:nth-child(3){transform:rotateY(90deg) translateZ(30px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(30px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(30px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(30px)}
+.c1{left:14%;top:30%}.c2{right:16%;top:62%;animation-duration:26s}
+@keyframes cb{to{transform:rotateX(360deg) rotateY(360deg)}}
+/* nav */
+nav{position:sticky;top:0;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;background:#06120dcc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:.85rem;padding:8px 16px;border-radius:30px;border:1px solid var(--line);background:#ffffff0d}
+nav a:hover{background:var(--gold);color:#241a05}
+/* hero */
+header{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px}
+.bism{font-family:Amiri,"Scheherazade New","Noto Naskh Arabic","Traditional Arabic",serif;font-size:clamp(2.2rem,9vw,5rem);line-height:1.7;color:var(--gold);text-shadow:0 4px 0 #6b4a0e,0 10px 30px #000a;direction:rtl;margin:0}
+.badge{border:1px solid var(--gold);color:var(--gold);padding:5px 16px;border-radius:30px;font-size:.8rem;letter-spacing:.1em;margin-top:14px}
+h1{font-size:clamp(2rem,7vw,3.8rem);margin:20px 0 6px;text-shadow:0 6px 24px #000a}
+header p{max-width:600px;color:var(--mute);margin:6px 0}
+section{max-width:860px;margin:auto;padding:46px 18px}
+h2{text-align:center;font-size:clamp(1.5rem,5vw,2.1rem);color:var(--gold);margin:0 0 18px;text-shadow:0 3px 14px #000a}
+.box{background:var(--box);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:18px;padding:26px 28px;box-shadow:0 24px 50px #0009,inset 0 1px 0 #ffffff22}
+.box p{margin:0 0 14px;color:var(--ink);font-size:1.02rem}.box p:last-child{margin:0}
+.btn{font:inherit;cursor:pointer;border:0;border-radius:40px;padding:12px 28px;background:linear-gradient(135deg,#e8bf62,#a8741a);color:#241a05;font-weight:bold;box-shadow:0 6px 0 #5f3f08,0 14px 24px #0008;text-decoration:none;display:inline-block;transition:.15s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #5f3f08}
+.parents{margin-top:16px;padding:16px;border:1px solid var(--gold);border-radius:14px;text-align:center;background:#e3b95a14}
+.parents b{display:block;font-size:1.15rem;color:var(--gold)}
+.soon{text-align:center;border-color:var(--gold)}.soon h3{margin:0 0 6px;font-size:1.5rem;color:var(--gold)}
+.contact{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:16px}
+footer{text-align:center;padding:30px 20px calc(30px + env(safe-area-inset-bottom,0px));color:var(--mute);font-size:.85rem;background:#06120dcc}
+.modal{position:fixed;inset:0;background:#000000b0;display:none;align-items:center;justify-content:center;padding:20px;z-index:50;perspective:900px}
+.modal.on{display:flex}
+.pop{background:linear-gradient(160deg,#10281d,#07120e);max-width:480px;width:100%;border-radius:24px;padding:32px 26px;border:2px solid var(--gold);text-align:center;box-shadow:0 30px 70px #000,0 0 40px #e3b95a33;animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{opacity:0;transform:rotateX(-80deg) scale(.5)}to{opacity:1;transform:none}}
+.pop .bism{font-size:2.4rem}.pop h3{margin:10px 0;font-size:1.4rem}.pop p{color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+form label{display:block;margin:0 0 14px;color:var(--mute);font-size:.9rem}
+form input,form textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#00000055;color:var(--ink);font:inherit;font-size:1rem}
+form input:focus,form textarea:focus{outline:2px solid var(--gold)}
+</style>
+</head>
+<body>
+<div class="scene" id="scene">
+  <div class="stars"></div><div class="moon"></div>
+  <div class="rings"><div class="ring ra"></div><div class="ring rb"></div><div class="ring rc"></div>
+    <div class="cube c1"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="cube c2"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <div class="layer l1" data-s=".05"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b7f86"/><stop offset="1" stop-color="#24464a"/></linearGradient></defs><path fill="url(#g1)" d="M0 400V210l110-80 90 60 140-130 120 110 100-70 150 120 130-100 140 90 120-120 150 130 120-70 70 40v220z"/></svg></div>
+  <div class="layer l2" data-s=".1"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6a58"/><stop offset="1" stop-color="#143a2c"/></linearGradient></defs><path fill="url(#g2)" d="M0 400V190l140-90 120 80 130-120 150 130 110-60 160 110 120-90 150 110 140-80 120 80v220z"/></svg></div>
+  <div class="layer l3" data-s=".18"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5039"/><stop offset="1" stop-color="#0d2a1e"/></linearGradient></defs><path fill="url(#g3)" d="M0 400V220l120-70 160 90 140-100 170 100 120-60 180 100 150-90 130 80 130-60 140 70v220z"/></svg></div>
+  <div class="layer l4" data-s=".3"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path fill="#081a12" d="M0 400V200c80-40 160 10 260-30s180 30 300-10 200 40 320 0 220 30 330-10 160 20 230 0v250z"/></svg></div>
+  <div class="fog"></div>
+</div>
+
+<nav>
+  <a href="#glance">Glance</a><a href="#mohallah">Mohallah</a><a href="#lah">Village Lah</a><a href="#alidhara">Alidhara</a><a href="#sadeeqshah">Sadeeq Shah</a><a href="#sadaat">Sadaat</a><a href="#shrines">Shrines</a><a href="#address">Address</a><a href="#owner">Owner</a><a href="#book">Book</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <p class="bism" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <span class="badge">✔ OFFICIAL WEBSITE</span>
+  <h1>Mohallah Sadeeq Shah</h1>
+  <p>Alidhara · Ward No. 09 · Village Lah<br>Tehsil Thannamandi – 185212</p>
+  <p><i>The Place of Tigers / Lions</i></p>
+</header>
+
+<section id="glance"><h2>Alidhara at a Glance</h2><div class="box">
+<p><b>Name of the Mohallah:</b> Mohallah Sadeeq Shah (Sadeeq Shah Mohallah)<br><b>Also known as:</b> Alidhara – “The Place of Tigers / Lions”<br><b>Ward:</b> No. 09<br><b>Village:</b> Lah (outsiders often call it “Lah Bawli”)<br><b>Tehsil:</b> Thannamandi<br><b>PIN code:</b> 185212<br><b>Named after:</b> Sadeeq Shah (Rahmatullah Alaih)<br><b>Who lives here:</b> The Sadaat family, the descendants of Hazrat Muhammad ﷺ</p>
+</div></section>
+
+<section id="mohallah"><h2>About Our Mohallah</h2><div class="box">
+<p>Alidhara is our mohallah, and the name of this mohallah is <b>Sadeeq Shah Mohallah</b>. These are not two different places. Alidhara is the beautiful and meaningful name by which the mohallah is known, and Mohallah Sadeeq Shah is its proper name. It stands in Ward No. 09 of the village Lah, in Tehsil Thannamandi, with the PIN code 185212.</p>
+<p>A mohallah is more than a group of houses. In our part of the world it is a small family of its own, where neighbours know each other by name, where elders are respected, where children grow up hearing the stories of their forefathers, and where joys and sorrows are shared together. Mohallah Sadeeq Shah is exactly such a place, and it is the heart of our family’s life in the village.</p>
+<p>This website has been created for one simple and honest purpose. If anybody wants to know about our mohallah, that is, where it is located, who lives here, what the name Alidhara means, which blessed places are nearby and who the people behind it are, then they should be able to find all of it in one place, written properly and with respect. Many people have heard the name of Lah, or Lah Bawli as outsiders often say, but very few know about Alidhara, and this website is an effort to introduce it to the world.</p>
+<p>The people of Mohallah Sadeeq Shah belong to the Sadaat family, who are the descendants of Hazrat Muhammad ﷺ. The mohallah is named after Sadeeq Shah (Rahmatullah Alaih), from a Hasani Syed family, whose story is told below. This noble lineage is the greatest honour of the mohallah, and it is also a responsibility, because it reminds every member of the family to live with good character, humility, truthfulness and kindness to others.</p>
+</div></section>
+
+<section id="lah"><h2>Our Village Lah</h2><div class="box">
+<p>Our mohallah is found in Lah, a village whose proper name is <b>Lah</b>. Lah is our village, and that is the name its own people use. Many people from outside, however, know our village as <b>“Lah Bawli”</b>, and this is the name by which it is most often recognised beyond the area. The village falls in Tehsil Thannamandi and its postal PIN code is 185212.</p>
+<p>The village is very beautiful. Its natural surroundings, its calm and simple way of life, and the warmth of its people make it a place that stays in the heart of everybody who belongs to it. For those of us who were born and raised here, Lah is not just an address on a form, it is our identity, our childhood, and our roots.</p>
+<p>The village is also known for a few particularly famous shrines, which have given it a spiritual identity beyond its own boundaries. People remember Lah for these blessed places, and the people of the village carry this reputation with pride and humility. Within this village, Alidhara is the mohallah where the Sadaat family lives, and so it holds a special place in the story of Lah.</p>
+<p>Today, many young people of the village study, work and travel away from home. But wherever they go, they still introduce themselves as people of Lah, and they still say with pride that their roots lie in Lah. This website also belongs to that feeling of belonging.</p>
+</div></section>
+
+<section id="alidhara"><h2>The Meaning of Alidhara</h2><div class="box">
+<p>The name <b>Alidhara</b> is made of two words, and each of them carries a deep meaning. The first part, “Ali”, refers to Hazrat Ali, who is known by the great title <b>Sher-e-Khuda</b>, the Lion of Allah. The second part, “Dhara”, means a place. When the two words are joined, Alidhara means the place of lions, that is, <b>“The Place of Tigers / Lions”</b>.</p>
+<p>Hazrat Ali is remembered in the Muslim world for his bravery, his knowledge, his justice and his devotion to Allah and His Messenger ﷺ. He was the cousin and son-in-law of Hazrat Muhammad ﷺ, married to his beloved daughter Hazrat Fatima, and the father of Imam Hassan and Imam Hussain. The title “Lion of Allah” was given to him because of his courage, and it shows that the courage of a true believer is always joined with faith, patience and fairness.</p>
+<p>So when we say that Alidhara is the place of lions, we do not mean wild animals. We mean a place that carries the name of Sher-e-Khuda and the spirit of courage, truth and honour. It is a name that every person of the mohallah is proud of, and it also asks them to live up to it, by standing for what is right, helping the weak, and never bowing before injustice.</p>
+</div></section>
+
+<section id="sadeeqshah"><h2>Sadeeq Shah (Rahmatullah Alaih)</h2><div class="box">
+<p><b>Family and spiritual introduction.</b> Sadeeq Shah (Rahmatullah Alaih) belongs to a respected Hasani Syed family. He is a descendant of Hazrat Syed Abdul Rahman Shah, who is also known by the name <b>Sakhi Rindan Shah (Rahmatullah Alaih)</b>. (“Rahmatullah Alaih” is a prayer meaning “may the mercy of Allah be upon him”, and it is said with respect for the pious.)</p>
+<p>According to family tradition, Hazrat Sakhi Rindan Shah (Rahmatullah Alaih) migrated from Baghdad and came to the state of Jammu and Kashmir. His shrine is located at <b>Dal Gate, Srinagar</b>.</p>
+<p>The elder brother of Sadeeq Shah (Rahmatullah Alaih) is <b>Hazrat Syed Mubarak Shah (Rahmatullah Alaih)</b>, who is a famous and great spiritual personality of this village. He is regarded as a friend (wali) of Allah, and the people of the area hold him in special devotion and respect.</p>
+<p>Sadeeq Shah (Rahmatullah Alaih) himself is also looked upon with honour and devotion by the people of the area, because of his piety and spiritual connection. A local tradition about him is well known: it is said that <b>every Thursday (Jumerat) a great lion visits his grave</b>. There is no fixed time for its arrival; sometimes people get to see it, and sometimes they do not. This tradition is narrated in the light of the belief in the Karamat-ul-Auliya, the miracles of the friends of Allah, which is a matter of faith for the people who hold it.</p>
+<p><b>Why our Mohallah carries his name.</b> It is because of Sadeeq Shah (Rahmatullah Alaih) that this mohallah is called <b>Mohallah Sadeeq Shah</b>, and the name keeps alive his memory and the identity of his family to this day.</p>
+</div></section>
+
+<section id="sadaat"><h2>The Sadaat Family</h2><div class="box">
+<p>The word Sadaat is the plural of Sayyid. A Sayyid is a person who belongs to the family of Hazrat Muhammad ﷺ, whose lineage reaches the Prophet ﷺ through Hazrat Fatima and Hazrat Ali, by way of Imam Hassan and Imam Hussain. In the Muslim world the Sadaat have always been shown great love and respect because of this relation to the Prophet ﷺ.</p>
+<p>In Alidhara, the Sadaat family has lived for generations, and it is the family of this mohallah. This lineage is not only a matter of pride, it is also a trust. A Sayyid is expected to be an example for others: to be honest in dealings, soft in speech, generous to the needy, respectful to parents and elders, and firm on prayer and good character.</p>
+<p>The family carries the legacy of its forefathers with humility. Younger members are encouraged to study, to do good in society, and to make the name of their family and their mohallah honourable wherever they go. Many of the achievements of the younger generation, some of which are mentioned in the owner’s section below, are the result of this upbringing and the prayers of the elders.</p>
+</div></section>
+
+<section id="shrines"><h2>Famous Shrines of Lah</h2><div class="box">
+<p>The village of Lah is known for some particularly famous shrines. In Muslim tradition, the shrines of the Auliya, the friends of Allah, are places where people go for prayer, remembrance of Allah, reflection and dua, and they are visited with respect, quiet and good manners.</p>
+<p><b>The shrine of Baba Mubarak Shah</b> is one of the best known sacred places of Lah. People of the village and nearby areas hold it in great respect, and it is an important part of the spiritual identity of the village.</p>
+<p><b>Darbar-e-Auliya (Peer Shakeel)</b> is another well known place of Lah. Peer Shakeel is the Gaddi Nasheen of the Darbar. The Gaddi Nasheen is the spiritual successor and the custodian of the seat of a shrine, who looks after the Darbar and carries forward its tradition.</p>
+<p>Anyone who visits these places is requested to go with respect, to dress and behave modestly, to keep the surroundings clean, and to remember that the real purpose of such a visit is to remember Allah and to improve one’s own character.</p>
+</div></section>
+
+<section id="address"><h2>Our Address &amp; How to Find Us</h2><div class="box">
+<p><b>Mohallah Sadeeq Shah, Ward No. 09, Alidhara, Lah, Tehsil Thannamandi – 185212.</b></p>
+<p>If you want to visit the mohallah, or if you simply want to know the way, please call or write to us using the contact details at the bottom of this page. We will be happy to guide you. Since this is a village, it is always best to inform us in advance, so that someone from the family can receive you properly.</p>
+<p>Guests are very dear to us. In our culture, a guest is a blessing, and people who come with good intentions, whether they are relatives, researchers, students or travellers, are always welcome.</p>
+</div></section>
+
+<section id="owner"><h2>About the Owner</h2><div class="box">
+<p>This website has been created by <b>Sayed Hussain Shah Jillani</b>, who is from the village Lah, and Alidhara is his native mohallah. He is the youngest author in his entire family. He currently studies at International School Rajouri, where he also serves as the <b>Head Coordinator</b>, selected by NPS Youth Club Rajouri. He is also a member of NPS Youth Club Rajouri.</p>
+<p>He took part in <b>Model United Nations (MUN)</b>, where students represent countries or personalities, research a topic, debate and try to find solutions, as in the real United Nations. He took part with the portfolio of <b>Mian Altaf Ahmed Larvi</b>, and he was given a participation certificate.</p>
+<p>He has also worked as an <b>ethical hacker</b>. Ethical hacking means finding weak points in websites and systems with permission, so that they can be fixed and made safe, rather than misused. He has completed more than 12 research studies on ethical hacking, and he has done bug hunting for 2 years. Outside studies and technology, he plays <b>badminton</b>.</p>
+<p>This website is created and managed from village Lah, Alidhara, Tehsil Thannamandi. The aim behind it is to give our mohallah an honest and proper identity on the internet.</p>
+<div class="parents">Behind every one of these achievements stand his honourable and respected parents, whose prayers, sacrifices and guidance are his greatest strength. He offers his deepest respect and gratitude to them:
+<b>Dr. Javed Sarwar Shah (Father)</b><b>Aasia Sarwar (Mother)</b></div>
+</div></section>
+
+<section id="book"><h2>Upcoming Book</h2><div class="box soon">
+<h3>Author of the book “Who Is Allah”</h3>
+<p>Sayed Hussain Shah Jillani is the author of the book <b>“Who Is Allah”</b>, which is currently being worked on. It is coming soon, In shaa Allah, in a few months. Please keep visiting this page for the announcement, and keep the author in your prayers.</p>
+</div></section>
+
+<section id="faq"><h2>Frequently Asked Questions</h2><div class="box">
+<p><b>Where is Mohallah Sadeeq Shah?</b><br>It is in Alidhara, Ward No. 09, village Lah, Tehsil Thannamandi – 185212.</p>
+<p><b>Is Alidhara a different place from Mohallah Sadeeq Shah?</b><br>No. Alidhara is our mohallah, and its name is Sadeeq Shah Mohallah.</p>
+<p><b>What does Alidhara mean?</b><br>Ali means Hazrat Ali, Sher-e-Khuda, and Dhara means place. Together it means “The Place of Tigers / Lions”.</p>
+<p><b>Why is it called Mohallah Sadeeq Shah?</b><br>The mohallah is named after Sadeeq Shah (Rahmatullah Alaih), a pious personality of a Hasani Syed family.</p>
+<p><b>Who lives in the mohallah?</b><br>The Sadaat family, the descendants of Hazrat Muhammad ﷺ.</p>
+<p><b>Which famous shrines are in Lah?</b><br>The shrine of Baba Mubarak Shah, and Darbar-e-Auliya (Peer Shakeel), the Gaddi Nasheen.</p>
+<p><b>Who made this website?</b><br>Sayed Hussain Shah Jillani, from village Lah.</p>
+</div></section>
+
+<section id="contact"><h2>Queries &amp; Contact</h2><div class="box">
+<p style="text-align:center">For any query, doubt or issue about the Mohallah, send your message below. It goes straight to the owner.</p>
+<form id="qf" autocomplete="on">
+<input name="company" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<label>Your name<input name="name" required maxlength="80" placeholder="Full name"></label>
+<label>Phone or email (so we can reply)<input name="contact" required maxlength="80" placeholder="+91… or name@email.com"></label>
+<label>Your query<textarea name="message" rows="5" required maxlength="1500" placeholder="Write your query or doubt here"></textarea></label>
+<div class="contact"><button class="btn" type="submit">Send Query</button><button class="btn" type="button" id="wa">Send on WhatsApp</button></div>
+<p id="st" role="status" style="text-align:center;margin-top:12px"></p>
+</form>
+<p style="text-align:center;margin-top:20px">📞 <b>+91 9906915701</b> &nbsp;·&nbsp; ✉️ <b>freehussain41@gmail.com</b></p>
+<div class="contact"><a class="btn" href="tel:+919906915701">Call Now</a><a class="btn" href="mailto:freehussain41@gmail.com?subject=Query%20about%20Mohallah%20Sadeeq%20Shah">Send Email</a><a class="btn" href="https://wa.me/919906915701" target="_blank" rel="noopener">WhatsApp Chat</a></div>
+</div></section>
+
+<footer>© 2026 Mohallah Sadeeq Shah, Alidhara, Lah · Created by Sayed Hussain Shah Jillani</footer>
+
+<div class="modal on" id="m"><div class="pop">
+<p class="bism" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<h3>Welcome to Mohallah Sadeeq Shah</h3>
+<p>Alidhara, Lah Bawli · The Place of Tigers / Lions</p>
+<button class="btn" onclick="document.getElementById('m').classList.remove('on')">Enter</button>
+</div></div>
+
+<script>
+var L=document.querySelectorAll('.layer'),S=document.getElementById('scene');
+function par(){var y=window.scrollY;L.forEach(function(e){e.style.transform='translateY('+(-y*e.dataset.s)+'px)'})}
+window.addEventListener('scroll',par,{passive:true});
+window.addEventListener('mousemove',function(e){var x=(e.clientX/innerWidth-.5)*4,y=(e.clientY/innerHeight-.5)*-4;S.style.perspectiveOrigin=(50+x*5)+'% '+(50+y*5)+'%'});
+
+var f=document.getElementById('qf'),st=document.getElementById('st'),MAIL='freehussain41@gmail.com',WA='919906915701';
+function txt(){return 'Name: '+f.name.value+'\nContact: '+f.contact.value+'\n\n'+f.message.value}
+f.addEventListener('submit',function(e){e.preventDefault();if(f.company.value)return;st.textContent='Sending…';
+var subj='New query from Mohallah Sadeeq Shah website';
+fetch('https://formsubmit.co/ajax/'+MAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:f.name.value,contact:f.contact.value,message:f.message.value,_subject:subj})})
+.then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(){st.textContent='✔ Your query has been sent. Thank you!';f.reset()})
+.catch(function(){st.textContent='Opening your email app to send the query…';location.href='mailto:'+MAIL+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(txt())})});
+document.getElementById('wa').addEventListener('click',function(){if(!f.message.value){st.textContent='Please write your query first.';return}window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Query from Mohallah Sadeeq Shah website\n'+txt()),'_blank')});
+</script>
+</body>
+</html>
